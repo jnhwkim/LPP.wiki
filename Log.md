@@ -1,4 +1,11 @@
-## 2015-04-28
+## 2015-04-29 (Wed)
+### ImageNet Preprocessing
+#### Export to lmdb with resizing
+- It needs about 300 GB. 
+- Target path is ```/opt2/caffe/examples/imagenet/ilsvrc12_<dataset>_lmdb/```.
+- ```caffe$ nohup ./examples/imagenet/create_imagenet.sh > creating_imagenet.log &```
+
+## 2015-04-28 (Tue)
 
 ### Upgrade Ubuntu OS
     sudo apt-get dist-upgrade
