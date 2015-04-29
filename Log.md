@@ -17,6 +17,11 @@ It will take about 6 days and 6 hours.
 
     caffe$ nohup ./build/tools/caffe train --solver=models/bvlc_reference_caffenet/solver.prototxt -logtostderr >> logs/caffenet.log 2>> logs/caffenet.log &
 
+You can see the process by this,
+
+    caffe$ tail -f logs/caffenet.log
+    $ tail -f /usr/local/caffe/logs/caffenet.log
+
 #### Monitoring GPU Usage
 ```nvidia-smi``` gives you this,
 <pre>
