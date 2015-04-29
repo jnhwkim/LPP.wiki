@@ -17,6 +17,29 @@ It will take about 6 days and 6 hours.
 
     caffe$ nohup ./build/tools/caffe train --solver=models/bvlc_reference_caffenet/solver.prototxt -logtostderr >> logs/caffenet.log 2>> logs/caffenet.log &
 
+#### Monitoring GPU Usage
+```nvidia-smi``` gives you this,
+<pre>
+Wed Apr 29 18:10:44 2015
++------------------------------------------------------+
+| NVIDIA-SMI 346.46     Driver Version: 346.46         |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|===============================+======================+======================|
+|   0  GeForce GTX TIT...  Off  | 0000:01:00.0     Off |                  N/A |
+| 57%   82C    P2   170W / 250W |   3381MiB /  6143MiB |     99%      Default |
++-------------------------------+----------------------+----------------------+
+
++-----------------------------------------------------------------------------+
+| Processes:                                                       GPU Memory |
+|  GPU       PID  Type  Process name                               Usage      |
+|=============================================================================|
+|    0     32083    C   ./build/tools/caffe                           3364MiB |
++-----------------------------------------------------------------------------+
+</pre>
+
+
 ## 2015-04-28 (Tue)
 
 ### Upgrade Ubuntu OS
