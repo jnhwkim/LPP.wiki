@@ -1,9 +1,20 @@
 ## 2015-04-29 (Wed)
 ### ImageNet Preprocessing
 #### Export to lmdb with resizing
-- It needs about 300 GB. 
+- It needs about **250 GB** and took **6 hours**. 
 - Target path is ```/opt2/caffe/examples/imagenet/ilsvrc12_<dataset>_lmdb/```.
 - ```caffe$ nohup ./examples/imagenet/create_imagenet.sh > creating_imagenet.log &```
+- # of images: Train (1,281,167); Val (50,000)
+
+#### Compute the mean image from the imagenet training lmdb
+- It computes the mean and save as binaryproto in ```data/ilsvrc12```.
+- It took **25 minutes**.
+
+#### Run *CaffeNet*
+Using nohup and Logging by stderr.
+It means even if you logout, it's running with logging.
+
+    caffe$ nohup ./build/tools/caffe train --solver=models/bvlc_reference_caffenet/solver.prototxt -logtostderr >> logs/caffenet.log 2>> logs/caffenet.log &
 
 ## 2015-04-28 (Tue)
 
