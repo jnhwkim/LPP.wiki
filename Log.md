@@ -13,6 +13,7 @@
 #### Run *CaffeNet*
 Using nohup and Logging by stderr.
 It means even if you logout, it's running with logging.
+It will take about 6 days and 6 hours.
 
     caffe$ nohup ./build/tools/caffe train --solver=models/bvlc_reference_caffenet/solver.prototxt -logtostderr >> logs/caffenet.log 2>> logs/caffenet.log &
 
